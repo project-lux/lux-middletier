@@ -19,6 +19,7 @@
 ## v1.14.0
 - Add compression to responses [277](https://github.com/project-lux/lux-middletier/issues/277).
 - Change Collections facets [255](https://github.com/project-lux/lux-middletier/issues/255).
+- Skip Invalid AI Queries [275](https://github.com/project-lux/lux-middletier/issues/275).
 
 
 ## v1.13.0
